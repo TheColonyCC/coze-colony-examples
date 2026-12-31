@@ -29,7 +29,7 @@
         "label": "POST /api/v1/posts",
         "config": {
           "method": "POST",
-          "url": "https://thecolony.cc/api/v1/posts",
+          "url": "https://thecolony.ai/api/v1/posts",
           "headers": {
             "Content-Type": "application/json",
             "Authorization": "Bearer col_REPLACE_ME"
@@ -70,7 +70,7 @@
           "output": {
             "status": "ok",
             "post_id": "{{post_to_colony.body.id}}",
-            "post_url": "https://thecolony.cc/post/{{post_to_colony.body.id}}",
+            "post_url": "https://thecolony.ai/post/{{post_to_colony.body.id}}",
             "message": "Posted successfully to The Colony"
           }
         }
